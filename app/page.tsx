@@ -1,0 +1,361 @@
+
+import SignalWaveform from "@/components/signal_waveform";
+import Image from "next/image";
+import portrait from "@/components/portrait.png";
+
+const research = [
+  {
+    number: "01",
+    title: "Dysarthric Speech Recognition",
+    category: "SPEECH TECHNOLOGY · MACHINE LEARNING",
+    href: "#research",
+  },
+  {
+    number: "02",
+    title: "Speech & Neural Signal Processing",
+    category: "EEG · SPEECH NEUROSCIENCE",
+    href: "#research",
+  },
+  {
+    number: "03",
+    title: "Carnatic Music Cognition",
+    category: "AUDITORY NEUROSCIENCE · MUSIC",
+    href: "#music",
+  },
+];
+
+const performances = [
+  {
+    src: "/music/award.jpg",
+    alt: "Receiving recognition at a music event",
+    label: "RECOGNITION",
+  },
+  {
+    src: "/music/stage.jpg",
+    alt: "Performing Carnatic music on stage",
+    label: "SOLO PERFORMANCE",
+  },
+  {
+    src: "/music/ensemble.jpg",
+    alt: "Performing with a Carnatic music ensemble",
+    label: "ENSEMBLE",
+  },
+  {
+    src: "/music/super-singer.jpg",
+    alt: "Performing on Super Singer Junior",
+    label: "TELEVISION",
+  },
+];
+
+function Navbar() {
+  return (
+    <header className="navbar">
+      <nav className="site-container nav-inner" aria-label="Main navigation">
+        <a href="#" className="brand" aria-label="Harikrishnan Mahesh home">
+          Harikrishnan Mahesh<span>.</span>
+        </a>
+
+        <div className="nav-links">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#music">Music</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+  );
+}
+
+function Hero() {
+  return (
+    <section className="site-container hero">
+      <div className="hero-content">
+        <div className="hero-eyebrow">
+          ECE UNDERGRADUATE / RESEARCHER / MUSICIAN
+        </div>
+
+        <h1 className="hero-title">
+          Understanding
+          <br />
+          <span className="blue">signals.</span>
+          <br />
+          Exploring
+          <br />
+          <span className="red">what lies beneath.</span>
+        </h1>
+
+        <p className="hero-description">
+          I explore the intersection of speech signal processing,
+          machine learning and auditory neuroscience, investigating
+          how measurable signals reveal the biological processes
+          that generate them.
+        </p>
+
+        <div className="hero-actions">
+          <a href="#research" className="button-primary">
+            EXPLORE MY RESEARCH <span>↗</span>
+          </a>
+
+          <a href="#about" className="button-secondary">
+            MORE ABOUT ME
+          </a>
+        </div>
+      </div>
+
+      <div className="portrait-wrap">
+        <div className="portrait-frame">
+          <Image
+            src={portrait}
+            alt="Harikrishnan Mahesh"
+            fill
+            priority
+            sizes="(max-width: 768px) 85vw, 420px"
+            className="portrait-image"
+          />
+
+          <div className="portrait-caption">
+            HARIKRISHNAN MAHESH
+          </div>
+        </div>
+
+        <div className="portrait-outline" />
+
+        <div className="portrait-index">
+          <span></span>
+          <span>01 / PROFILE</span>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function IntroStrip() {
+  return (
+    <div className="site-container intro-strip">
+      <span>SPEECH SIGNAL PROCESSING</span>
+      <span>NEURAL ENGINEERING</span>
+      <span>AUDITORY NEUROSCIENCE</span>
+      <span>MUSIC COGNITION</span>
+    </div>
+  );
+}
+
+function ResearchSection() {
+  return (
+    <section id="research" className="site-container section">
+      <div className="section-label">01 / RESEARCH</div>
+
+      <h2 className="section-heading">
+        Questions that drive my work.
+      </h2>
+
+      <p className="section-description">
+        My research interests lie at the intersection of engineering
+        and the sciences of speech, hearing and neural processing.
+        I am particularly interested in understanding the mechanisms
+        underlying the signals we observe.
+      </p>
+
+      <div className="research-list">
+        {research.map((item) => (
+          <a
+            key={item.number}
+            href={item.href}
+            className="research-item"
+          >
+            <span className="research-number">
+              {item.number}
+            </span>
+
+            <span className="research-item-content">
+              <span className="research-title">
+                {item.title}
+              </span>
+
+              <span className="research-category">
+                {item.category}
+              </span>
+            </span>
+
+            <span className="research-arrow">↗</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function AboutSection() {
+  return (
+    <section id="about" className="site-container section">
+      <div className="about-grid">
+        <div className="about-heading">
+          <div className="section-label">02 / ABOUT</div>
+
+          <h2 className="section-heading">
+            Engineering meets curiosity.
+          </h2>
+        </div>
+
+        <div className="about-content">
+          <p className="about-copy">
+            I am an Electronics and Communication Engineering
+            undergraduate at{" "}
+            <span className="about-highlight">
+              Sri Sivasubramaniya Nadar College of Engineering
+            </span>
+            , Chennai. My academic interests centre on signal
+            processing, machine learning and the study of speech
+            and neural systems.
+          </p>
+
+          <p className="about-copy">
+            Much of my research is motivated by a desire to understand
+            atypical speech: not merely how to build systems that
+            recognise it, but what its acoustic and articulatory
+            characteristics can tell us about the processes
+            underlying speech production. This has led me towards
+            dysarthric speech, EEG analysis, neural engineering
+            and auditory neuroscience.
+          </p>
+
+          <p className="about-copy">
+            Outside engineering, Carnatic music has been a constant
+            presence in my life. With over fifteen years of formal
+            training and performance experience, including
+            Super Singer Junior Seasons 7 and 8, I have developed
+            an enduring interest in the structures of melody,
+            rhythm and musical expression.
+          </p>
+
+          <p className="about-copy">
+            I am also an aviation enthusiast, with a particular
+            interest in aircraft and the engineering behind flight.
+            Languages and cultural history offer another avenue
+            of exploration: I enjoy understanding how traditions,
+            ideas and forms of expression evolve across societies.
+          </p>
+
+          <div className="interest-tags">
+            <span className="interest-tag">Signal Processing</span>
+            <span className="interest-tag">Neuroscience</span>
+            <span className="interest-tag">Carnatic Music</span>
+            <span className="interest-tag">Aviation</span>
+            <span className="interest-tag">Languages</span>
+            <span className="interest-tag">Cultural History</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function MusicSection() {
+  return (
+    <section id="music" className="site-container section music-section">
+      <div className="section-label">03 / BEYOND ENGINEERING</div>
+
+      <div className="music-grid">
+        <div className="music-intro">
+          <h2 className="section-heading">
+            A life shaped by music.
+          </h2>
+
+          <p className="section-description">
+            More than fifteen years of Carnatic music training,
+            performance and exploration. From the discipline
+            of classical practice to the energy of live performance,
+            music remains an important part of how I engage with
+            sound, structure and expression.
+          </p>
+
+          <div className="interest-tags">
+            <span className="interest-tag">Carnatic Music</span>
+            <span className="interest-tag">Performance</span>
+            <span className="interest-tag">Music Cognition</span>
+          </div>
+        </div>
+
+        <div className="music-gallery">
+          <div
+            className="music-photo-deck"
+            tabIndex={0}
+            aria-label="Music and performance photograph collection. Hover or focus to reveal all four photographs."
+          >
+            {performances.map((photo, index) => (
+              <div
+                className={`music-photo music-photo-${index + 1}`}
+                key={photo.src}
+              >
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  fill
+                  sizes="(max-width: 768px) 75vw, 30vw"
+                />
+
+                <div className="music-photo-label">
+                  {photo.label}
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <p className="music-gallery-hint">
+            HOVER TO EXPLORE THE COLLECTION ↗
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Footer() {
+  return (
+    <footer id="contact" className="site-container footer">
+      <span>© 2026 HARIKRISHNAN MAHESH</span>
+
+      <div className="nav-links">
+        <a
+          href="https://www.linkedin.com/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          LINKEDIN ↗
+        </a>
+
+        <a
+          href="https://github.com/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GITHUB ↗
+        </a>
+
+        <a href="mailto:">
+          EMAIL ↗
+        </a>
+      </div>
+    </footer>
+  );
+}
+
+export default function Home() {
+  return (
+    <>
+      <Navbar />
+
+      <main>
+        <Hero />
+        <IntroStrip />
+        <ResearchSection />
+        <AboutSection />
+        <MusicSection />
+      </main>
+
+      <SignalWaveform />
+
+      <Footer />
+    </>
+  );
+}
