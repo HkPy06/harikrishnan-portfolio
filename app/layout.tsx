@@ -4,6 +4,7 @@ import {
   DM_Serif_Display,
   IBM_Plex_Mono,
 } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 
 import "./globals.css";
 
@@ -59,6 +60,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${dmSans.variable} ${dmSerif.variable} ${ibmPlexMono.variable}`}>
         {children}
+        <Analytics />
       </body>
     </html>
   );
