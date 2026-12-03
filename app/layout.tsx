@@ -1,6 +1,4 @@
-
-import type { Metadata } from "next";
-
+import type { Metadata, Viewport } from "next";
 import {
   DM_Sans,
   DM_Serif_Display,
@@ -27,9 +25,9 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Harikrishnan Mahesh | Research & Engineering",
+  title: "Harikrishnan Mahesh | Research, Engineering & Music",
   description:
-    "Personal website of Harikrishnan Mahesh, exploring speech signal processing, neural engineering, auditory neuroscience and music cognition.",
+    "Personal website of Harikrishnan Mahesh — exploring speech signal processing, machine learning, auditory neuroscience and music cognition.",
   keywords: [
     "Harikrishnan Mahesh",
     "Speech Signal Processing",
@@ -39,6 +37,17 @@ export const metadata: Metadata = {
     "Carnatic Music Cognition",
   ],
   authors: [{ name: "Harikrishnan Mahesh" }],
+  openGraph: {
+    title: "Harikrishnan Mahesh | Research, Engineering & Music",
+    description:
+      "Research at the intersection of speech signal processing, machine learning, auditory neuroscience and music.",
+    type: "website",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#111318",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({
@@ -48,9 +57,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${dmSans.variable} ${dmSerif.variable} ${ibmPlexMono.variable}`}
-      >
+      <body className={`${dmSans.variable} ${dmSerif.variable} ${ibmPlexMono.variable}`}>
         {children}
       </body>
     </html>
