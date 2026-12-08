@@ -32,6 +32,8 @@ const archive: ArchiveCategory[] = [
           "First Prize – Sri Purandaradasa Trust, Vocal Music Competition.",
           "Second Prize – Mylapore Fine Arts Club, Papanasam Sivan Compositions.",
           "Second Prize – Mylapore Fine Arts Club, Thiruppugazh.",
+          "Certificate of Merit – Mylapore Fine Arts Club, Oothukadu Venkata Subbaiyer Compositions.",
+          "Certificate of Merit – Mylapore Fine Arts Club, Purandaradasa Compositions.",
         ],
       },
       {
@@ -441,19 +443,41 @@ function ArchiveSection() {
 
 function Footer() {
   return (
-    <footer className="site-container footer">
-      <span>© 2026 HARIKRISHNAN MAHESH</span>
-
-      <div className="nav-links">
-        <Link href="/">HOME</Link>
+    <footer id="contact" className="site-container footer">
+      <div className="footer-contact">
+        <div className="section-label">04 / GET IN TOUCH</div>
+        <h2 className="footer-heading">Let's connect.</h2>
+        <p className="footer-description">
+          For research collaborations, academic opportunities, musical
+          engagements or simply a conversation, feel free to reach out.
+        </p>
 
         <a
-          href="https://www.youtube.com/@hamsanadam_hkr"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="mailto:harialain2006@gmail.com"
+          className="footer-email"
         >
-          YOUTUBE ↗
+          harialain2006@gmail.com <span>↗</span>
         </a>
+
+        <div className="footer-social-links">
+          <a href="https://www.linkedin.com/in/harikrishnan-m8391283033/" target="_blank" rel="noopener noreferrer">
+            LINKEDIN ↗
+          </a>
+          <a href="https://github.com/HkPy06" target="_blank" rel="noopener noreferrer">
+            GITHUB ↗
+          </a>
+          <a href="https://www.instagram.com/harikrishnan_2k6/" target="_blank" rel="noopener noreferrer">
+            INSTAGRAM ↗
+          </a>
+          <a href="https://www.youtube.com/@hamsanadam_hkr" target="_blank" rel="noopener noreferrer">
+            YOUTUBE ↗
+          </a>
+        </div>
+      </div>
+
+      <div className="footer-bottom">
+        <span>© 2026 HARIKRISHNAN MAHESH</span>
+        <a href="#" className="footer-back-to-top">BACK TO TOP ↑</a>
       </div>
     </footer>
   );

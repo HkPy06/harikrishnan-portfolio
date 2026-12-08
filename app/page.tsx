@@ -41,7 +41,7 @@ function Navbar() {
         </a>
         <div className="nav-links">
           <a href="#about" className="active" aria-current="page">About</a>
-          <a href="#research">Research</a>
+          <a href="/research">Research</a>
           <a href="/music">Music</a>
           <a href="#contact">Contact</a>
         </div>
