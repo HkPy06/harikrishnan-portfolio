@@ -331,6 +331,7 @@ function ResearchInterests() {
   );
 }
 
+
 function Footer() {
   return (
     <footer id="contact" className="site-container footer">
@@ -349,6 +350,14 @@ function Footer() {
           className="footer-email"
         >
           harialain2006@gmail.com <span>↗</span>
+        </a>
+
+        <a
+          href="/Harikrishnan%20Mahesh%20-%20CV.pdf"
+          download="Harikrishnan_Mahesh_CV.pdf"
+          className="footer-cv"
+        >
+          DOWNLOAD CV <span>↓</span>
         </a>
 
         <div className="footer-social-links">
@@ -396,6 +405,7 @@ function Footer() {
     </footer>
   );
 }
+
 
 export default function ResearchPage() {
   return (
